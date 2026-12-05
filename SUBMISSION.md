@@ -1,4 +1,4 @@
-Submission Header: Problem 4 – AI Voice Agent Safety & Invariant Verification
+Problem 4 – AI Voice Agent Safety & Invariant Verification
 Candidate Name: Anurag Goyal
 Institution & Roll Identifier: VIT Bhopal University | 23BAI11143
 GitHub Repository Link: https://github.com/ag3528764-code/yubi-challenge-voice-safety
