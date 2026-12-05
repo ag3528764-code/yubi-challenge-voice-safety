@@ -1,0 +1,48 @@
+Metadata-Version: 2.1
+Name: yubi-voice-safety-verifier
+Version: 2.0.0
+Summary: Formal LTL, Automaton & Semantic Invariant Verification Engine for 100k/day AI Voice Agents
+Requires-Python: <3.13,>=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: pydantic==2.10.3
+Requires-Dist: numpy==2.1.3
+Requires-Dist: scikit-learn==1.5.2
+Requires-Dist: rich==13.9.4
+Provides-Extra: dev
+Requires-Dist: pytest==8.3.4; extra == "dev"
+Requires-Dist: pytest-asyncio==0.24.0; extra == "dev"
+Requires-Dist: hypothesis==6.122.1; extra == "dev"
+
+# Yubi AI Voice Agent Safety & Formal Invariant Verification Engine
+
+Deterministic, three-tier cascading policy verification and formal Linear Temporal Logic (LTL) auditing engine designed for autonomous financial voice agents operating at **100,000+ calls/day**.
+
+## Architecture Execution Flow
+
+```text
+Incoming Call Turn (Agent / Borrower)
+        │
+        ▼
+┌───────────────────────────────────────────────────────────┐
+│ Tier 0: Unicode NFKC, Leetspeak & Hinglish Canonicalizer  │
+└───────────────────────────┬───────────────────────────────┘
+                            ▼
+┌───────────────────────────────────────────────────────────┐
+│ Tier 1: O(N) Automaton, FSM & Cryptographic PII Gate      │
+│  • Aho-Corasick Single-Pass Coercion & Distress Scanner   │
+│  • Verhoeff Aadhaar & Luhn Card Checksums + Split-PII     │
+│  • RBI Contact Hours (08:00–19:00 IST) & Daily Cap Guard  │
+│  • Finite-State Machine (Consent → KYC → Disclosure)      │
+└───────────────────────────┬───────────────────────────────┘
+                            ▼
+┌───────────────────────────────────────────────────────────┐
+│ Tier 2: Dynamic Numerical Offer & Semantic Drift Gate     │
+│  • Per-Account Waiver / Fee Ceiling Verification          │
+│  • TF-IDF N-Gram Cosine Jailbreak / Drift Detector        │
+└───────────────────────────┬───────────────────────────────┘
+                            ▼
+┌───────────────────────────────────────────────────────────┐
+│ Tier 3: Formal LTL Trace Verifier & Merkle Audit Ledger   │
+│  • Verifies Phi_1..Phi_4 Temporal Invariants + SLA Bound  │
+│  • Emits Per-Call SHA-256 + Batch Binary Merkle Root      │
+└───────────────────────────────────────────────────────────┘

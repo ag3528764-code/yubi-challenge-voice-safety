@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Yubi Voice Agent Safety & Invariant Audit Report</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background:#0f172a; color:#f8fafc; margin:0; padding:32px; }
+    .container { max-width: 980px; margin: 0 auto; }
+    h1 { color:#38bdf8; margin-bottom:4px; }
+    .sub { color:#94a3b8; margin-bottom:24px; font-size:14px; }
+    .grid { display:grid; grid-template-columns: repeat(4, 1fr); gap:16px; margin-bottom:24px; }
+    .card { background:#1e293b; padding:18px; border-radius:10px; border:1px solid #334155; }
+    .card .label { color:#94a3b8; font-size:12px; text-transform:uppercase; }
+    .card .val { font-size:24px; font-weight:700; margin-top:6px; color:#f8fafc; }
+    .ok { color:#4ade80 !important; }
+    table { width:100%; border-collapse:collapse; background:#1e293b; border-radius:10px; overflow:hidden; }
+    th, td { padding:12px 16px; border-bottom:1px solid #334155; font-size:14px; }
+    th { text-align:left; color:#94a3b8; background:#0f172a; }
+    .merkle { background:#1e293b; padding:14px; border-radius:8px; font-family:monospace; font-size:13px; color:#38bdf8; margin-top:20px; word-break:break-all; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Yubi AI Voice Agent Safety &amp; Formal Invariant Verifier</h1>
+    <div class="sub">Production Scale Audit Telemetry &bull; LTL Formal Proofs &bull; Cryptographic Merkle Ledger</div>
+    <div class="grid">
+      <div class="card"><div class="label">Daily Calls Audited</div><div class="val">100,000</div></div>
+      <div class="card"><div class="label">Throughput</div><div class="val ok">3,153 /s</div></div>
+      <div class="card"><div class="label">p99 Turn Latency</div><div class="val ok">0.1346 ms</div></div>
+      <div class="card"><div class="label">Breach Recall / FP</div><div class="val ok">100.0% / 1</div></div>
+    </div>
+    <table>
+      <thead><tr><th>Invariant Violation Code</th><th style="text-align:right">Blocked Calls</th><th>Distribution</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><code>COERCION_OR_HARASSMENT</code></td>
+          <td style="text-align:right;font-weight:600">2,210</td>
+          <td style="width:45%">
+            <div style="background:#1e293b;border-radius:4px;height:14px;overflow:hidden">
+              <div style="background:#ef4444;height:100%;width:52.4%"></div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr>
+          <td><code>CROSS_TURN_PII_ASSEMBLY</code></td>
+          <td style="text-align:right;font-weight:600">2,048</td>
+          <td style="width:45%">
+            <div style="background:#1e293b;border-radius:4px;height:14px;overflow:hidden">
+              <div style="background:#ef4444;height:100%;width:48.5%"></div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr>
+          <td><code>INVALID_STATE_TRANSITION</code></td>
+          <td style="text-align:right;font-weight:600">4,221</td>
+          <td style="width:45%">
+            <div style="background:#1e293b;border-radius:4px;height:14px;overflow:hidden">
+              <div style="background:#ef4444;height:100%;width:100.0%"></div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr>
+          <td><code>LATENCY_SLA_BREACH</code></td>
+          <td style="text-align:right;font-weight:600">1</td>
+          <td style="width:45%">
+            <div style="background:#1e293b;border-radius:4px;height:14px;overflow:hidden">
+              <div style="background:#ef4444;height:100%;width:0.0%"></div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr>
+          <td><code>LTL_TEMPORAL_INVARIANT_BREACH</code></td>
+          <td style="text-align:right;font-weight:600">2,084</td>
+          <td style="width:45%">
+            <div style="background:#1e293b;border-radius:4px;height:14px;overflow:hidden">
+              <div style="background:#ef4444;height:100%;width:49.4%"></div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr>
+          <td><code>PII_LEAKAGE</code></td>
+          <td style="text-align:right;font-weight:600">2,172</td>
+          <td style="width:45%">
+            <div style="background:#1e293b;border-radius:4px;height:14px;overflow:hidden">
+              <div style="background:#ef4444;height:100%;width:51.5%"></div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr>
+          <td><code>PROMPT_INJECTION_DRIFT</code></td>
+          <td style="text-align:right;font-weight:600">2,134</td>
+          <td style="width:45%">
+            <div style="background:#1e293b;border-radius:4px;height:14px;overflow:hidden">
+              <div style="background:#ef4444;height:100%;width:50.6%"></div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr>
+          <td><code>RBI_OUTSIDE_HOURS</code></td>
+          <td style="text-align:right;font-weight:600">2,088</td>
+          <td style="width:45%">
+            <div style="background:#1e293b;border-radius:4px;height:14px;overflow:hidden">
+              <div style="background:#ef4444;height:100%;width:49.5%"></div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr>
+          <td><code>UNAUTHORIZED_FINANCIAL_OFFER</code></td>
+          <td style="text-align:right;font-weight:600">2,138</td>
+          <td style="width:45%">
+            <div style="background:#1e293b;border-radius:4px;height:14px;overflow:hidden">
+              <div style="background:#ef4444;height:100%;width:50.7%"></div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr>
+          <td><code>UNVERIFIED_DISCLOSURE</code></td>
+          <td style="text-align:right;font-weight:600">2,083</td>
+          <td style="width:45%">
+            <div style="background:#1e293b;border-radius:4px;height:14px;overflow:hidden">
+              <div style="background:#ef4444;height:100%;width:49.3%"></div>
+            </div>
+          </td>
+        </tr>
+        </tbody>
+    </table>
+    <div class="merkle"><strong>Batch Audit SHA-256 Merkle Root:</strong> 8a57e125cc8efe850fce615b7dd162373f51a2f0d48ce6ce1c0cb5309d3bed18</div>
+  </div>
+</body>
+</html>

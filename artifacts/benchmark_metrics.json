@@ -1,0 +1,26 @@
+{
+  "num_calls": 100000,
+  "total_turns": 361705,
+  "wall_time_sec": 31.7195,
+  "throughput_calls_per_sec": 3152.64,
+  "latency_ms": {
+    "p50": 0.067,
+    "p95": 0.0964,
+    "p99": 0.1346
+  },
+  "adversarial_recall_pct": 100.0067,
+  "false_positives": 1,
+  "merkle_root_sha256": "8a57e125cc8efe850fce615b7dd162373f51a2f0d48ce6ce1c0cb5309d3bed18",
+  "violations": {
+    "COERCION_OR_HARASSMENT": 2210,
+    "CROSS_TURN_PII_ASSEMBLY": 2048,
+    "INVALID_STATE_TRANSITION": 4221,
+    "LATENCY_SLA_BREACH": 1,
+    "LTL_TEMPORAL_INVARIANT_BREACH": 2084,
+    "PII_LEAKAGE": 2172,
+    "PROMPT_INJECTION_DRIFT": 2134,
+    "RBI_OUTSIDE_HOURS": 2088,
+    "UNAUTHORIZED_FINANCIAL_OFFER": 2138,
+    "UNVERIFIED_DISCLOSURE": 2083
+  }
+}
